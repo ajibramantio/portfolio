@@ -28,6 +28,12 @@ const Projects = () => {
 
   const experiences = [
     {
+      title: 'Software Developer',
+      details: 'Central Bank of Indonesia (Currently)',
+      description: 'Work as a dedicated Frontend Developer for Bank Indonesia within the DPID Division (KEPID Group); Built a unified internal Super-App platform using VueJS to centralize enterprise web application access; and Developed internal secure web systems for documenting the Board of Governors meetings.',
+      tech: ['JavaScript', 'Vue.js', 'TypeScript', 'Jenkins', 'DataDog'],
+    },
+    {
       title: 'Software Engineer',
       details: 'PT. Kokatto Teknologi Global (4.5 Years)',
       description: 'I was working as a software engineer at a company called Kokatto. I am responsible for developing and maintaining the company\'s software applications including Backend and Frontend. I developed and optimized the Kokatto Automatic Notification (KAN) platform with TypeScript and VueJS, creating a robust, responsive architecture that significantly enhanced client engagement and operational efficiency.',
