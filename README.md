@@ -1,83 +1,32 @@
 # Portfolio Website
 
-A modern, responsive portfolio website built with React and Tailwind CSS, featuring smooth animations, loading states, and an interactive user experience.
+A responsive personal portfolio built with React and Tailwind CSS. The site introduces Bramantio Krisno Aji, his skills, experience, and contact information.
 
-## Features
+## Development
 
-- 🎨 **Modern Design**: Clean, minimalist design with dark theme
-- 📱 **Fully Responsive**: Works seamlessly on all devices
-- ✨ **Smooth Animations**: Scroll-triggered animations and transitions
-- ⚡ **Loading States**: Elegant loading screen on initial load
-- 🎯 **Interactive Navigation**: Smooth scrolling with active section highlighting
-- 🖼️ **Image Protection**: Background image implementation for profile photo
+Install dependencies and start the development server:
 
-## Tech Stack
-
-- **React 19.2.3** - UI library
-- **Tailwind CSS 3.4.19** - Utility-first CSS framework
-- **React Scripts 5.0.1** - Build tooling
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js (v14 or higher)
-- npm or yarn
-
-### Installation
-
-1. Clone the repository:
-```bash
-git clone <your-repo-url>
-cd expertise-react
-```
-
-2. Install dependencies:
 ```bash
 npm install
-```
-
-3. Start the development server:
-```bash
 npm start
 ```
 
-The app will open at [http://localhost:3000](http://localhost:3000)
-
-### Build for Production
+Run the tests and create a production build:
 
 ```bash
+npm test -- --watchAll=false
 npm run build
 ```
 
-This creates an optimized production build in the `build` folder.
+Deploy the production build to GitHub Pages with `npm run deploy`.
 
-## Project Structure
+## Structure and design
 
-```
-src/
-├── components/
-│   ├── About/          # About section
-│   ├── Contact/        # Contact section with social links
-│   ├── Footer/         # Footer component
-│   ├── Hero/           # Hero section with profile
-│   ├── Loading/        # Loading spinner component
-│   ├── Navbar/         # Navigation bar
-│   ├── Projects/       # Experiences/Projects section
-│   └── Skills/         # Skills section
-├── assets/             # Images and static assets
-├── App.jsx             # Main application component
-└── index.js            # Entry point
-```
+- `src/components/layout/`: navigation, shared section layout, and footer.
+- `src/components/sections/`: the hero, about, skills, experience, and contact sections.
+- `src/data/`: navigation, skills, and experience content.
+- `src/assets/`: images and other static assets.
 
-## Deployment
+The design uses `#121417` for the background, `#D9DCE1` for text, and `#FF5A1F` as an accent. Section reveals use `IntersectionObserver` and CSS transforms; content remains visible when the observer is unavailable. Animations and smooth scrolling respect the user's reduced-motion preference.
 
-This project can be deployed to:
-- **Vercel**: Connect your GitHub repo for automatic deployments
-- **Netlify**: Drag and drop the `build` folder
-- **GitHub Pages**: Use `gh-pages` package
-- **Any static hosting service**: Upload the `build` folder
-
-## License
-
-This project is private and personal.
+The experience section retains the `#experiences` anchor for existing links.
